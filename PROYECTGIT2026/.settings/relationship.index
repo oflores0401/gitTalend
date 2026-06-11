@@ -1,0 +1,16 @@
+[ {
+  "baseItem" : {
+    "id" : "_u0CKcGXTEfGb4-7epdsH9A",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_kXaakGXTEfGb4-7epdsH9A",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_kXaakGXTEfGb4-7epdsH9A - CUSTOMERS",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+} ]
